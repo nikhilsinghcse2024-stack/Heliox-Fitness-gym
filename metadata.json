@@ -1,0 +1,8 @@
+{
+  "name": "Heliox Fitness Gym Agra",
+  "description": "Conversion-focused luxury website for Heliox Fitness Gym with Kamla Nagar and Khandari branches in Agra, live Google reviews, AI Fitness Coach, BMI/calorie calculator, and free-trial booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
